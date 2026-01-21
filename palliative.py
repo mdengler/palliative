@@ -17,7 +17,7 @@ Copyright (C) 2015 Martin T Dengler <martin@martindengler.com> ; LICENSE: GPL-3.
 import datetime as dtm
 import random as rnd
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 DEFAULT = "DEFAULT"
 
@@ -47,9 +47,11 @@ DEFAULTS = {
     ( 3, 12): "EMOJI",
     ( 4, None): "GAUSS",
     ( 5, 14): "GREENGUY",
+    ( 9, 18): "WIT",
     ( 9, 19): "PIRATE",
     (10,  2): "MAGIC",
     (11, 13): "KOAN",
+    (11, 15): "PUNS",
     }
 
 _today = dtm.date.today()
@@ -1494,4 +1496,70 @@ PALLIATIVES = {
         "Bruce Schneier once compressed a single bit of information to half its size.",
         'echo "scale=72047;sqrt(2)" | bc -l | tr 0-9 .enShciurB',
     ],
+    "WIT": [
+        '''"He had delusions of adequacy" – Walter Kerr''',
+        '''"He has all the virtues I dislike and none of the vices I admire." – Winston Churchill''',
+        '''"I have never killed a man, but I have read many obituaries with great pleasure." – Clarence Darrow''',
+        '''"He has never been known to use a word that might send a reader to the dictionary." – William Faulkner (about Ernest Hemingway)''',
+        '''"Poor Faulkner. Does he really think big emotions come from big words?" – Ernest Hemingway (about William Faulkner)''',
+        '''"Thank you for sending me a copy of your book. I'll waste no time reading it." – Moses Hadas''',
+        '''"I didn't attend the funeral, but I sent a nice letter saying I approved of it." – Mark Twain''',
+        '''"He has no enemies, but is intensely disliked by his friends." – Oscar Wilde''',
+        '''"I am enclosing two tickets to the first night of my new play; bring a friend, if you have one." – George Bernard Shaw to Winston Churchill''',
+        '''"Cannot possibly attend first night, will attend second... if there is one." – Winston Churchill, in response''',
+        '''"I feel so miserable without you; it's almost like having you here." – Stephen Bishop''',
+        '''"He is a self-made man and worships his creator." – John Bright''',
+        '''"I've just learned about his illness. Let's hope it's nothing trivial." – Irvin S. Cobb''',
+        '''"He is not only dull himself; he is the cause of dullness in others." – Samuel Johnson''',
+        '''"He is simply a shiver looking for a spine to run up." – Paul Keating''',
+        '''"He loves nature in spite of what it did to him." – Forrest Tucker''',
+        '''"Why do you sit there looking like an envelope without any address on it?" – Mark Twain''',
+        '''"His mother should have thrown him away and kept the stork." – Mae West''',
+        '''"Some cause happiness wherever they go; others, whenever they go." – Oscar Wilde''',
+        '''"He uses statistics as a drunken man uses lamp-posts... for support rather than illumination." – Andrew Lang (1844–1912)''',
+        '''"He has Van Gogh's ear for music." – Billy Wilder''',
+        '''"I've had a perfectly wonderful evening. But I'm afraid this wasn't it." – Groucho Marx''',
+        '''Lady Astor said to Winston Churchill, "If you were my husband I'd give you poison." He said, "If you were my wife, I'd drink it."''',
+        '''"He can compress the most words into the smallest idea of any man I know." – Abraham Lincoln''',
+        '''"There's nothing wrong with you that reincarnation won't cure." – Jack E. Leonard''',
+        '''"They never open their mouths without subtracting from the sum of human knowledge." – Thomas Brackett Reed''',
+        '''"He inherited some good instincts from his Quaker forebears, but by diligent hard work, he overcame them." – James Reston (about Richard Nixon)''',
+        '''"He is a very modest man, but then he has much to be modest about." - Winston Churchill, about Clement Atlee''',
+        '''"I never forget a face. In your case, I'll make an exception" - Groucho Marx''',
+        '''"I am in the smallest room of the house. I have your review in front of me. Soon it will be behind me." - Max Reger''',
+        '''“From the moment I picked up your book until I put it down, I was convulsed with laughter. Someday I intend reading it.''',
+    ],
+   "PUNS": [
+       '''What do you call a circle of iron (II) ions? A ferrous wheel!''',
+       '''When eating out with friends, I never order seafood. I don't want to seem shellfish.''',
+       '''I saw a used parachute for sale that the seller assured me was in mint condition. He said it was used once, but never opened.''',
+       '''I'm sorry if you thought it was meant to be a joke. I promise, it was a typo, and completely punintended.''',
+       '''A man walks into a into a bar surprised to see many large pieces of meat suspended from the ceiling. He then asks the bartender "what is this meat for?" The bartender replies "if you can jump up and bite a chunk of meat off, you get free drinks for the whole night, but if you miss, you have to buy drinks for everyone for an hour." The man then replies "nah, the steaks are too high"''',
+       '''Do you know why you rarely hear any puns about steak? Steak puns are a rare medium well done.''',
+       '''Did you hear about the psychic dwarf that escaped from prison? The police are looking for a small medium at large.''',
+       '''I bought quite an expensive coat made of velcro. Massive ripoff.''',
+       '''Making a belt out of watches is a waist of time.''',
+       '''Once you've seen one shopping centre, you've seen the mall.''',
+       '''What's the difference between a well-dressed man on a unicycle and a poorly dressed man on a bicycle? Attire''',
+       '''Lately, I've been reading about Anti-gravity. The book is impossible to put down.''',
+       '''My science class went on a field trip to a pencil factory, but I didn't really see the point.''',
+       '''The barman says: "We don't serve faster-than-light particles here." A tachyon enters a bar.''',
+       '''What do you get when you cross a pun with a rhetorical question?''',
+       '''I tried to catch some fog once, but I mist.''',
+       '''I always say: a good pun is it's own re-word.''',
+       '''I had a dream about being a muffler. I woke up exhausted.''',
+       '''There is no 'i' in denial''',
+       '''My friend got fired from the calendar factory. Apparently, they don't like when people take a day off.''',
+       '''When you think about it, shovels were truly a ground-breaking invention.''',
+       '''How do you think the unthinkable? .... With an itheberg.''',
+       '''I was going to tell a joke about an oil rig worker, but I was told it was too crude.''',
+       '''This is a robbery! Give me all your money or you're geography!" "Geography? Don't you mean history?" "Don't change the subject!''',
+       '''What do you call a sleepwalking nun? A roamin' catholic''',
+       '''Did you hear about the police station that had its toilet stolen? The cops have nothing to go on." ;  "All that's left is a hole in the floor. They're looking into it.''',
+       '''What do you call a nun in a wheelchair? Virgin Mobile''',
+       '''I'm suffering from emotional constipation. I haven't given a crap in days.''',
+       '''A Spanish-speaking magician told his audience he'd disappear on the count of three. He began counting 'Uno, dos...'. And he disappeared without a tres.''',
+       '''I once entered a pun contest. You could send in as many entries as you liked. I sent ten in. Didn't win. No pun in ten did.''',
+   ],
+
 }
